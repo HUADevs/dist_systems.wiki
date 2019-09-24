@@ -12,29 +12,29 @@
 
 **Contents**
 
-- [Employee Guidelines]()
-	- [System Login]()
-	- [Homepage]()
-	- [Insurances]()
-		- [Create New Insurance]()
-		- [View Insurance List]()
-	- [Damages]()
-		- [Declare Damage]()
-		- [View all Damages]()
-		- [View all Damages for Approval]()
-		- [Damage Overview]()
-- [Administrator Instructions]()
-	- [System Login]()
-	- [Homepage]()
-	- [Users]()
-		- [Add New User]()
-		- [Editing / Deleting Users]()
-	- [Roles]()
-		- [Add New Role]()
-		- [Editing / Deleting Roles]()
-	- [Services]()       
-		- [Add New Services]()
-		-  [Editing / Deleting Services]() 
+- [Employee Guidelines](https://github.com/HUADevs/dist_systems/wiki/Home/#Employee-Guidelines)
+	- [System Login](https://github.com/HUADevs/dist_systems/wiki/Home/#System-Login)
+	- [Homepage](https://github.com/HUADevs/dist_systems/wiki/Home/#Homepage)
+	- [Insurances](https://github.com/HUADevs/dist_systems/wiki/Home/#Insurances)
+		- [Create New Insurance](https://github.com/HUADevs/dist_systems/wiki/Home/#Create-New-Insurance)
+		- [View Insurance List](https://github.com/HUADevs/dist_systems/wiki/Home/#View-Insurance-List)
+	- [Damages](https://github.com/HUADevs/dist_systems/wiki/Home/#Damages)
+		- [Declare Damage](https://github.com/HUADevs/dist_systems/wiki/Home/#Declare-Damage)
+		- [View all Damages](https://github.com/HUADevs/dist_systems/wiki/Home/#View-all-Damages)
+		- [View all Damages for Approval](https://github.com/HUADevs/dist_systems/wiki/Home/#View-all-Damages-for-Approval)
+		- [Damage Overview](https://github.com/HUADevs/dist_systems/wiki/Home/#Damage-Overview)
+- [Administrator Instructions](https://github.com/HUADevs/dist_systems/wiki/Home/#Administrator-Instructions)
+	- [System Login](https://github.com/HUADevs/dist_systems/wiki/Home/#System-Login-1)
+	- [Homepage](https://github.com/HUADevs/dist_systems/wiki/Home/#Homepage-1)
+	- [Users](https://github.com/HUADevs/dist_systems/wiki/Home/#Users)
+		- [Add New User](https://github.com/HUADevs/dist_systems/wiki/Home/#Add-New-User)
+		- [Editing / Deleting Users](https://github.com/HUADevs/dist_systems/wiki/Home/#Editing-/-Deleting-Users)
+	- [Roles](https://github.com/HUADevs/dist_systems/wiki/Home/#Roles)
+		- [Add New Role](https://github.com/HUADevs/dist_systems/wiki/Home/#Add-New-Role)
+		- [Editing / Deleting Roles](https://github.com/HUADevs/dist_systems/wiki/Home/#Editing-/-Deleting-Roles)
+	- [Services](https://github.com/HUADevs/dist_systems/wiki/Home/#Services)       
+		- [Add New Services](https://github.com/HUADevs/dist_systems/wiki/Home/#Add-New-Service)
+		-  [Editing / Deleting Services](https://github.com/HUADevs/dist_systems/wiki/Home/#Editing-/-Deleting-Services) 
 
 
 
@@ -93,7 +93,7 @@ The review again shows some customer and insurance information as well as the co
 
 #### Declare Damage
 
-On the damage form submission page, the employee must enter the damage description in the `Description` **(1)** field (limit up to 100 characters). In addition, the corresponding cost **(2)** of the damage must be placed (in decimal) according to the customer 's documents as well as a photograph of **(3)** the damage (supported image types are : jpg, jpeg and png). Clicking `Submit` **(4)** after correctly completing all fields will send the damage claim form for approval.
+On the damage form submission page, the employee must enter the damage description in the `Description` **(1)** field (limit up to 100 characters). In addition, the corresponding cost **(2)** of the damage must be placed (in decimal) according to the customer 's documents as well as a photograph of **(3)** the damage (supported image types are: jpg, jpeg and png). Clicking `Submit` **(4)** after correctly completing all fields will send the damage claim form for approval.
 
 ![Declare Damage](https://drive.google.com/uc?id=1H6BwrgFWfFtClIqzv4Pwlug4epciP5FS)
 
