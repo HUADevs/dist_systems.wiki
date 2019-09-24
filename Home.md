@@ -28,13 +28,13 @@
 	- [Homepage](https://github.com/HUADevs/dist_systems/wiki/Home/#Homepage-1)
 	- [Users](https://github.com/HUADevs/dist_systems/wiki/Home/#Users)
 		- [Add New User](https://github.com/HUADevs/dist_systems/wiki/Home/#Add-New-User)
-		- [Editing / Deleting Users](https://github.com/HUADevs/dist_systems/wiki/Home/#Editing-/-Deleting-Users)
+		- [Editing / Deleting Users](https://github.com/HUADevs/dist_systems/wiki/Home/#Editing--Deleting-Users)
 	- [Roles](https://github.com/HUADevs/dist_systems/wiki/Home/#Roles)
 		- [Add New Role](https://github.com/HUADevs/dist_systems/wiki/Home/#Add-New-Role)
-		- [Editing / Deleting Roles](https://github.com/HUADevs/dist_systems/wiki/Home/#Editing-/-Deleting-Roles)
+		- [Editing / Deleting Roles](https://github.com/HUADevs/dist_systems/wiki/Home/#Editing--Deleting-Roles)
 	- [Services](https://github.com/HUADevs/dist_systems/wiki/Home/#Services)       
 		- [Add New Services](https://github.com/HUADevs/dist_systems/wiki/Home/#Add-New-Service)
-		-  [Editing / Deleting Services](https://github.com/HUADevs/dist_systems/wiki/Home/#Editing-/-Deleting-Services) 
+		-  [Editing / Deleting Services](https://github.com/HUADevs/dist_systems/wiki/Home/#Editing--Deleting-Services) 
 
 
 
@@ -61,7 +61,7 @@ When logged in, the following fields will appear where the employee must enter h
 
 ### Insurances 
 
- #### Create  New Insurance
+ #### Create New Insurance
 
 To submit new insurance, the employee first searches for the vehicle to be insured using its registration plate number **(1)**.
  
