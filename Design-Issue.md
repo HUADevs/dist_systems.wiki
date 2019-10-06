@@ -22,7 +22,7 @@
 	- [Modify / Delete User Information (UML Activity Diagram)]()
 	- [Role Registration (UML Activity Diagram)]()
 	- [Delete Role (UML Activity Diagram)]()
-	- [Registering / Updating / Deleting Supported Services (UML Activity Diagram)]() 
+	- [Registering / Updating / Deleting Supported Services (UML Sequence Diagram)]() 
 
 
 ## Reference and description of services (UML Use Case)
