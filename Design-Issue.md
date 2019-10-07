@@ -18,11 +18,11 @@
 	- [Registration of new insurance (UML Activity Diagram)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#registration-of-new-insurance-uml-activity-diagram)
 	- [Damage declaration and approval (UML Sequence Diagram)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#damage-declaration-and-approval-uml-sequence-diagram)
 - [Service Functionality Description (User Management System)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#service-functionality-description-user-management-system)
-	- [Create a New User (UML Activity Diagram)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#create-a-new-user)
-	- [Modify / Delete User Information (UML Activity Diagram)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#modify-delete-user-information-uml-activity-diagram)
+	- [Create a New User (UML Activity Diagram)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#create-a-new-user-uml-activity-diagram)
+	- [Modify / Delete User Information (UML Activity Diagram)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#modify--delete-user-information-uml-activity-diagram)
 	- [Role Registration (UML Activity Diagram)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#role-registration-uml-activity-diagram)
 	- [Delete Role (UML Activity Diagram)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#delete-role-uml-activity-diagram)
-	- [Registering / Updating / Deleting Supported Services (UML Sequence Diagram)]() 
+	- [Registering / Updating / Deleting Supported Services (UML Sequence Diagram)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#registering--updating--deleting-supported-services-uml-sequence-diagram) 
 
 
 ## Reference and description of services (UML Use Case)
