@@ -10,10 +10,10 @@
 
 **Contents**
 
-- [Reference and description of services (UML Use Case)]()
-- [Structure Description]()
-	- [Internal insurance management system relationships (ER Diagram)]()
-	- [User Directory Management System Classes (UML Class Diagram)]()
+- [Reference and description of services (UML Use Case)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#reference-and-description-of-services-uml-use-case)
+- [Structure Description](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#structure-description)
+	- [Internal insurance management system relationships (ER Diagram)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#internal-insurance-management-system-relationships-er-diagram)
+	- [User Directory Management System Classes (UML Class Diagram)](https://github.com/HUADevs/dist_systems/wiki/Design-Issue#user-directory-management-system-classes-uml-class-diagram)
 - [Service Functionality Description (Internal Insurance System)]()
 	- [Registration of new insurance (UML Activity Diagram)]()
 	- [Damage declaration and approval (UML Sequence Diagram)]()
